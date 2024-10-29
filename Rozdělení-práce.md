@@ -8,3 +8,4 @@
 | 07.10. 2024     | 16.10. 2024    | Gitlab Wiki         | Štěpán Š.         |
 | 14.10. 2024     | 16.03. 2024    | Datový model        | Martin Š.         |
 | 16.10. 2024     | --.--. 2024    | Prototyp            | Vít Nováček       |
+| 23.10. 2024     | 29.10. 2024    | Github+Vercel deploy| Martin Š.         |
