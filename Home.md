@@ -17,7 +17,7 @@ Cílem tohoto projektu je vytvořit webovou aplikaci, která umožní uživatel�
 Aktuální stav projektu:
 - **Fáze 1: Analýza** - Právě probíhá. Tvoří se diagramy use cases, procesů a datový model. Prioritizují se požadavky.
 - **Fáze 2: Vývoj back-endu** - Plánováno na přelom října a listopadu.
-- **Fáze 3: Vývoj front-endu** - Plánováno na listopad.
+- **Fáze 3: Vývoj front-endu** - Právě probíhá. Vytvořeny již - Přihlášení, Registrace, Přehled kapslí, Vytvoření kapsle ( s pozváním ostatních), Přidání souborů do kapsle.
 - **Fáze 4: Testování** - Plánováno na přelom listopadu a prosince.
 - **Fáze 5: Nasazení a monitoring** - Plánováno na prosinec.
 
