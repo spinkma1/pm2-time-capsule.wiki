@@ -24,6 +24,9 @@ Aktuální stav projektu:
 ---
 
 ## 4. Odkaz na dokumenty
+
+[Diagram](https://drive.google.com/file/d/1FPwGFw0CysDPK3DEgfMC-IvTao4673hw/view?usp=sharing)
+
 [Google složka](https://drive.google.com/drive/folders/1Uw87H1i67mCHTBlB12BlbKyGXnIorghF?usp=sharing)
 
 [Rozdělení práce](https://github.com/spinkma1/pm2-time-capsule/wiki/Rozd%C4%9Blen%C3%AD-pr%C3%A1ce)
